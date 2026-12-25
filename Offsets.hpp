@@ -101,6 +101,7 @@ namespace Offsets {
     }
 
     namespace Camera {
+         inline constexpr uintptr_t CFrame = 0xc0;
          inline constexpr uintptr_t CameraSubject = 0xb0;
          inline constexpr uintptr_t CameraType = 0x120;
          inline constexpr uintptr_t FieldOfView = 0x128;
@@ -237,12 +238,17 @@ namespace Offsets {
          inline constexpr uintptr_t AABBMin = 0x180;
          inline constexpr uintptr_t Faces = 0x30;
          inline constexpr uintptr_t FacesEnd = 0x38;
+         inline constexpr uintptr_t LodTable = 0x1e8;
          inline constexpr uintptr_t Vertices = 0x0;
          inline constexpr uintptr_t VerticesEnd = 0x8;
     }
 
     namespace GeometryD3D11 {
          inline constexpr uintptr_t VTableRva = 0x75b3078;
+    }
+
+    namespace GlobalState {
+         inline constexpr uintptr_t Registry = 0x620;
     }
 
     namespace GuiBase2D {
@@ -253,17 +259,18 @@ namespace Offsets {
 
     namespace GuiObject {
          inline constexpr uintptr_t BackgroundColor3 = 0x2d8;
-         inline constexpr uintptr_t BackgroundTransparency = 0x2e4;
+         inline constexpr uintptr_t BackgroundTransparency = 0x2fc;
          inline constexpr uintptr_t BorderColor3 = 0x2e4;
+         inline constexpr uintptr_t ContentText = 0xa38;
          inline constexpr uintptr_t Image = 0x670;
          inline constexpr uintptr_t ImageRectOffset = 0x7c4;
          inline constexpr uintptr_t LayoutOrder = 0x314;
          inline constexpr uintptr_t Position = 0x2a8;
-         inline constexpr uintptr_t RichText = 0x7d0;
-         inline constexpr uintptr_t Rotation = 0xd0;
+         inline constexpr uintptr_t RichText = 0xb25;
+         inline constexpr uintptr_t Rotation = 0x32c;
          inline constexpr uintptr_t ScreenGui_Enabled = 0x260;
          inline constexpr uintptr_t Size = 0x2c8;
-         inline constexpr uintptr_t Text = 0xa38;
+         inline constexpr uintptr_t Text = 0xab8;
          inline constexpr uintptr_t TextColor3 = 0xae8;
          inline constexpr uintptr_t Visible = 0x345;
          inline constexpr uintptr_t ZIndex = 0x33c;
@@ -305,7 +312,7 @@ namespace Offsets {
          inline constexpr uintptr_t RequiresNeck = 0x1d6;
          inline constexpr uintptr_t RigType = 0x1b8;
          inline constexpr uintptr_t SeatPart = 0xf0;
-         inline constexpr uintptr_t Sit = 0x1d6;
+         inline constexpr uintptr_t Sit = 0x1d7;
          inline constexpr uintptr_t TargetPoint = 0x140;
          inline constexpr uintptr_t UseJumpPower = 0x1d9;
          inline constexpr uintptr_t Walkspeed = 0x1c8;
@@ -316,14 +323,20 @@ namespace Offsets {
          inline constexpr uintptr_t AttributeContainer = 0x38;
          inline constexpr uintptr_t ChildrenEnd = 0x8;
          inline constexpr uintptr_t ChildrenStart = 0x70;
+         inline constexpr uintptr_t ChildrenStride = 0x10;
          inline constexpr uintptr_t ClassBase = 0x1b8;
          inline constexpr uintptr_t ClassDescriptor = 0x18;
          inline constexpr uintptr_t ClassName = 0x8;
+         inline constexpr uintptr_t GetAttribute = 0x1e01c10;
          inline constexpr uintptr_t Name = 0x0;
          inline constexpr uintptr_t NameContainer = 0x68;
          inline constexpr uintptr_t Parent = 0x60;
          inline constexpr uintptr_t SetParent = 0x1df9bd0;
          inline constexpr uintptr_t This = 0x8;
+    }
+
+    namespace IntValue {
+         inline constexpr uintptr_t Value = 0xa0;
     }
 
     namespace JointInstance {
@@ -371,6 +384,12 @@ namespace Offsets {
          inline constexpr uintptr_t Hash = 0x188;
     }
 
+    namespace LuaPage {
+         inline constexpr uintptr_t BlockSize = 0x24;
+         inline constexpr uintptr_t Data = 0x40;
+         inline constexpr uintptr_t PageSize = 0x20;
+    }
+
     namespace Luau {
          inline constexpr uintptr_t ClosureCFunction = 0x28;
          inline constexpr uintptr_t ClosureEnv = 0x10;
@@ -389,13 +408,13 @@ namespace Offsets {
          inline constexpr uintptr_t TStringLen = 0x14;
          inline constexpr uintptr_t TValueSize = 0x10;
          inline constexpr uintptr_t TValueTT = 0xc;
-         inline constexpr uintptr_t TableArray = 0x18;
+         inline constexpr uintptr_t TableArray = 0x28;
          inline constexpr uintptr_t TableLSizeNode = 0x4;
          inline constexpr uintptr_t TableMetatable = 0x10;
          inline constexpr uintptr_t TableNode = 0x20;
          inline constexpr uintptr_t TableNodeMask8 = 0x5;
          inline constexpr uintptr_t TableSize = 0x30;
-         inline constexpr uintptr_t TableSizeArray = 0xc;
+         inline constexpr uintptr_t TableSizeArray = 0x8;
          inline constexpr uintptr_t TagBoolean = 0x1;
          inline constexpr uintptr_t TagFunction = 0x7;
          inline constexpr uintptr_t TagNil = 0x0;
@@ -489,11 +508,17 @@ namespace Offsets {
          inline constexpr uintptr_t ByteCode = 0x120;
          inline constexpr uintptr_t GUID = 0xb8;
          inline constexpr uintptr_t IsCoreScript = 0x95;
+         inline constexpr uintptr_t LuaThread = 0x148;
+         inline constexpr uintptr_t RegistryRef = 0x150;
     }
 
     namespace MouseService {
          inline constexpr uintptr_t InputObject = 0xe8;
          inline constexpr uintptr_t MousePosition = 0xbc;
+    }
+
+    namespace NumberValue {
+         inline constexpr uintptr_t Value = 0xa0;
     }
 
     namespace ParticleEmitter {
@@ -636,6 +661,8 @@ namespace Offsets {
     }
 
     namespace Signals {
+         inline constexpr uintptr_t FireMouseHoverLeave = 0x4732550;
+         inline constexpr uintptr_t FireRightMouseClick = 0x4730fe0;
          inline constexpr uintptr_t IsLegalSendEvent = 0x4732900;
     }
 
@@ -650,7 +677,7 @@ namespace Offsets {
          inline constexpr uintptr_t SkyboxRt = 0x1a0;
          inline constexpr uintptr_t SkyboxUp = 0x1d0;
          inline constexpr uintptr_t StarCount = 0x230;
-         inline constexpr uintptr_t SunAngularSize = 0x224;
+         inline constexpr uintptr_t SunAngularSize = 0x234;
          inline constexpr uintptr_t SunTextureId = 0x200;
     }
 
