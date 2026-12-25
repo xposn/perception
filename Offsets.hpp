@@ -2,7 +2,7 @@
 #include <cstdint>
 #include <string>
 namespace Offsets {
-    inline std::string ClientVersion = "version-c1f9d027352b4852";
+    inline std::string ClientVersion = "version-52ce6b53b208434f";
 
     namespace AirProperties {
          inline constexpr uintptr_t AirDensity = 0x18;
@@ -141,7 +141,7 @@ namespace Offsets {
     }
 
     namespace ComponentMap {
-         inline constexpr uintptr_t AttributeTypeId = 0x8;
+         inline constexpr uintptr_t AttributeTypeId = 0x9;
          inline constexpr uintptr_t Entries = 0x0;
          inline constexpr uintptr_t EntriesEnd = 0x8;
          inline constexpr uintptr_t EntrySize = 0x10;
@@ -178,7 +178,7 @@ namespace Offsets {
          inline constexpr uintptr_t ContextPtr = 0x1a0;
          inline constexpr uintptr_t DevicePtr = 0x198;
          inline constexpr uintptr_t SwapChainPtr = 0x80;
-         inline constexpr uintptr_t VTableRva = 0x75b2850;
+         inline constexpr uintptr_t VTableRva = 0x75b29b0;
     }
 
     namespace DragDetector {
@@ -196,7 +196,7 @@ namespace Offsets {
     }
 
     namespace FFlag {
-         inline constexpr uintptr_t PhysicsSenderMaxBandwidthBpsScaling = 0x8701e80;
+         inline constexpr uintptr_t PhysicsSenderMaxBandwidthBpsScaling = 0x8701d80;
     }
 
     namespace FakeDataModel {
@@ -208,8 +208,8 @@ namespace Offsets {
          inline constexpr uintptr_t BindingSubobject = 0x90;
          inline constexpr uintptr_t EntityBegin = 0x48;
          inline constexpr uintptr_t EntityEnd = 0x50;
-         inline constexpr uintptr_t VTableRva = 0x7617598;
-         inline constexpr uintptr_t VTableRvaSub = 0x7617458;
+         inline constexpr uintptr_t VTableRva = 0x7617568;
+         inline constexpr uintptr_t VTableRvaSub = 0x7617428;
     }
 
     namespace FastClusterEntity {
@@ -222,13 +222,13 @@ namespace Offsets {
          inline constexpr uintptr_t ContextPtr = 0x8;
          inline constexpr uintptr_t DecalMaterialPtr = 0x48;
          inline constexpr uintptr_t MaterialPtr = 0x20;
-         inline constexpr uintptr_t MeshVTableRva = 0x7618508;
+         inline constexpr uintptr_t MeshVTableRva = 0x7618518;
          inline constexpr uintptr_t NextEntity = 0x28;
          inline constexpr uintptr_t PrimitiveIndexArrayPtr = 0x80;
          inline constexpr uintptr_t RenderQueueId = 0x10;
          inline constexpr uintptr_t Stride = 0x28;
          inline constexpr uintptr_t TechniqueArrayPtr = 0x70;
-         inline constexpr uintptr_t VTableRva = 0x76184c0;
+         inline constexpr uintptr_t VTableRva = 0x76184d0;
          inline constexpr uintptr_t VertexBuffer = 0x50;
     }
 
@@ -242,7 +242,7 @@ namespace Offsets {
     }
 
     namespace GeometryD3D11 {
-         inline constexpr uintptr_t VTableRva = 0x75b3058;
+         inline constexpr uintptr_t VTableRva = 0x75b3078;
     }
 
     namespace GuiBase2D {
@@ -319,11 +319,10 @@ namespace Offsets {
          inline constexpr uintptr_t ClassBase = 0x1b8;
          inline constexpr uintptr_t ClassDescriptor = 0x18;
          inline constexpr uintptr_t ClassName = 0x8;
-         inline constexpr uintptr_t GetAttribute = 0x1e015c0;
          inline constexpr uintptr_t Name = 0x0;
          inline constexpr uintptr_t NameContainer = 0x68;
          inline constexpr uintptr_t Parent = 0x60;
-         inline constexpr uintptr_t SetParent = 0x1df9580;
+         inline constexpr uintptr_t SetParent = 0x1df9bd0;
          inline constexpr uintptr_t This = 0x8;
     }
 
@@ -379,7 +378,7 @@ namespace Offsets {
          inline constexpr uintptr_t ClosureNUpvalues = 0x6;
          inline constexpr uintptr_t ClosureProto = 0x18;
          inline constexpr uintptr_t ClosureUpvals = 0x20;
-         inline constexpr uintptr_t DummyNodeRva = 0x6c1b170;
+         inline constexpr uintptr_t DummyNodeRva = 0x6c1b1a0;
          inline constexpr uintptr_t GCHeaderTT = 0x0;
          inline constexpr uintptr_t NodeKey = 0x10;
          inline constexpr uintptr_t NodeKeyTT = 0x1c;
@@ -559,22 +558,23 @@ namespace Offsets {
          inline constexpr uintptr_t Enabled = 0x13e;
          inline constexpr uintptr_t GamepadKeyCode = 0x124;
          inline constexpr uintptr_t HoldDuration = 0x128;
-         inline constexpr uintptr_t InputHoldBegin = 0x3b5c160;
-         inline constexpr uintptr_t InputHoldEnd = 0x3b5c240;
+         inline constexpr uintptr_t InputHoldBegin = 0x3b5c8c0;
+         inline constexpr uintptr_t InputHoldEnd = 0x3b5c9a0;
          inline constexpr uintptr_t KeyCode = 0x12c;
          inline constexpr uintptr_t MaxActivationDistance = 0x130;
          inline constexpr uintptr_t ObjectText = 0xd8;
          inline constexpr uintptr_t RequiresLineOfSight = 0x13f;
+         inline constexpr uintptr_t Trigger = 0x3b5c370;
     }
 
     namespace RakNet {
-         inline constexpr uintptr_t Connect = 0x322d260;
-         inline constexpr uintptr_t DeallocatePacket = 0x3251bd0;
-         inline constexpr uintptr_t Receive = 0x32314c0;
-         inline constexpr uintptr_t Send = 0x3230ea0;
-         inline constexpr uintptr_t Shutdown = 0x322d3f0;
-         inline constexpr uintptr_t Startup = 0x322a990;
-         inline constexpr uintptr_t VTableRva = 0x75b0990;
+         inline constexpr uintptr_t Connect = 0x322d800;
+         inline constexpr uintptr_t DeallocatePacket = 0x3252170;
+         inline constexpr uintptr_t Receive = 0x3231a60;
+         inline constexpr uintptr_t Send = 0x3231440;
+         inline constexpr uintptr_t Shutdown = 0x322d990;
+         inline constexpr uintptr_t Startup = 0x322af30;
+         inline constexpr uintptr_t VTableRva = 0x75b0978;
     }
 
     namespace Raycast {
@@ -583,23 +583,23 @@ namespace Offsets {
     }
 
     namespace RemoteEvent {
-         inline constexpr uintptr_t InstanceArgumentMeta0 = 0x937fb40;
+         inline constexpr uintptr_t InstanceArgumentMeta0 = 0x937fb30;
          inline constexpr uintptr_t InstanceArgumentMeta1 = 0x92af650;
-         inline constexpr uintptr_t OnClientEvent = 0x3fe2030;
-         inline constexpr uintptr_t OnServerEvent = 0x3fe1fe0;
+         inline constexpr uintptr_t OnClientEvent = 0x3fe2790;
+         inline constexpr uintptr_t OnServerEvent = 0x3fe2740;
     }
 
     namespace RemoteFunction {
-         inline constexpr uintptr_t InvokeServer = 0x405a6e0;
-         inline constexpr uintptr_t OnClientInvoke = 0x405ae30;
+         inline constexpr uintptr_t InvokeServer = 0x405ae40;
+         inline constexpr uintptr_t OnClientInvoke = 0x405b590;
     }
 
     namespace RenderEntityVtable {
-         inline constexpr uintptr_t InstancedEntity2 = 0x7615f68;
-         inline constexpr uintptr_t ModelLodEntity = 0x7617b68;
-         inline constexpr uintptr_t SlimRenderEntity = 0x7617210;
-         inline constexpr uintptr_t SmoothClusterEntity = 0x76175d8;
-         inline constexpr uintptr_t SmoothClusterGrassEntity = 0x7617650;
+         inline constexpr uintptr_t InstancedEntity2 = 0x76160b8;
+         inline constexpr uintptr_t ModelLodEntity = 0x7617b78;
+         inline constexpr uintptr_t SlimRenderEntity = 0x7617218;
+         inline constexpr uintptr_t SmoothClusterEntity = 0x76175e8;
+         inline constexpr uintptr_t SmoothClusterGrassEntity = 0x7617648;
     }
 
     namespace RenderJob {
@@ -621,8 +621,8 @@ namespace Offsets {
     }
 
     namespace Rva {
-         inline constexpr uintptr_t SoftOcclusionImplCb = 0x7614df0;
-         inline constexpr uintptr_t SoftOcclusionTargetCb = 0x7614e18;
+         inline constexpr uintptr_t SoftOcclusionImplCb = 0x7614e28;
+         inline constexpr uintptr_t SoftOcclusionTargetCb = 0x7614e00;
     }
 
     namespace Script {
@@ -636,7 +636,7 @@ namespace Offsets {
     }
 
     namespace Signals {
-         inline constexpr uintptr_t IsLegalSendEvent = 0x47321a0;
+         inline constexpr uintptr_t IsLegalSendEvent = 0x4732900;
     }
 
     namespace Sky {
@@ -705,7 +705,7 @@ namespace Offsets {
          inline constexpr uintptr_t JobName = 0x18;
          inline constexpr uintptr_t JobStart = 0xc8;
          inline constexpr uintptr_t MaxFPS = 0xb0;
-         inline constexpr uintptr_t Pointer = 0x939d9e8;
+         inline constexpr uintptr_t Pointer = 0x939d9d8;
     }
 
     namespace Team {
@@ -734,9 +734,9 @@ namespace Offsets {
     }
 
     namespace Tool {
-         inline constexpr uintptr_t Activate = 0x3a57c20;
+         inline constexpr uintptr_t Activate = 0x3a58380;
          inline constexpr uintptr_t CanBeDropped = 0x4b0;
-         inline constexpr uintptr_t Deactivate = 0x3a57cd0;
+         inline constexpr uintptr_t Deactivate = 0x3a58430;
          inline constexpr uintptr_t Enabled = 0x4b1;
          inline constexpr uintptr_t Grip = 0x4a4;
          inline constexpr uintptr_t ManualActivationOnly = 0x4b2;
